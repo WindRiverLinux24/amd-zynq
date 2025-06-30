@@ -387,6 +387,7 @@ CUSTOMER_RECIPES:xilinx += 'fsbl'
 CUSTOMER_RECIPES:xilinx-tools += 'external-hdf'
 CUSTOMER_RECIPES:xilinx-tools += 'bitstream-extraction'
 CUSTOMER_RECIPES:xilinx-standalone += 'fsbl-firmware'
+CUSTOMER_RECIPES:xilinx-standalone += 'embeddedsw-source'
 IMAGE_INSTALL:append = " xilinx-bootbin"
 WRL_ZYNQ_BOOTBIN_TARGET = "zc706" or WRL_ZYNQ_BOOTBIN_TARGET = "zc702"
 BB_NO_NETWORK = '0'
